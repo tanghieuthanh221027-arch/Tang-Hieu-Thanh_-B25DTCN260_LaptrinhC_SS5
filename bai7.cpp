@@ -10,11 +10,10 @@ int main (){
 	}else {
 		printf("ki tu khong hop le");
 	} 
-		
-	
 	return 0 ;
 }
 			
 		
+
 
 
